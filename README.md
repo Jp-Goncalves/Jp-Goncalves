@@ -1,16 +1,15 @@
-## Hi there 👋
+# João Paulo Gonçalves
 
-<!--
-**Jp-Goncalves/Jp-Goncalves** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend engineer with 10+ years of experience in .NET and C#, working on
+event-driven systems and data pipelines.
 
-Here are some ideas to get you started:
+## What I work with
+C#, .NET, SQL Server, PostgreSQL, RabbitMQ, Redis, Python, dbt, Airflow
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+**[raio-x-publico](https://github.com/Jp-Goncalves/raio-x-publico)**: a batch ELT
+pipeline for São Paulo municipal spending data (Python, PostgreSQL, dbt, Airflow,
+dashboard).
+
+## Links
+[LinkedIn](https://linkedin.com/in/jp-goncalves)
